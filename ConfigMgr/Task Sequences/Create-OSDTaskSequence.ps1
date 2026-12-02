@@ -523,7 +523,7 @@ Apply Device Drivers
 
 Write-Host "Creating Apply Drivers TS Steps.." -ForegroundColor Yellow 
 
-$DriverPacks = Get-CMDriverPackage | Where-Object {$_.Description -like '*Windows 10*' } | Select Name -ExpandProperty Name
+$DriverPacks = Get-CMDriverPackage | Where-Object {$_.Description -like '*Windows 10*' } | Select-Object Name -ExpandProperty Name
 
 ForEach ($DriverPack in $DriverPacks ) { 
 
